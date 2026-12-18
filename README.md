@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Durga Bhavani 👋
 
-<!--
-**kollubhavani187-droid/kollubhavani187-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Currently Learning Python Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+☁️ Aspiring AI Cloud Engineer
+
+🎯 My Goal: To become an AI Cloud Engineer at Microsoft.
+
+## Skills
+- Python (Learning)
+- Problem Solving
+- Basic Programming
+
+## Currently Learning
+- Python
+- Data Structures and Algorithms
+- English Communication
+
+## My Projects
+- Python Programming Practice
+
+## About Me
+I am a passionate learner. I enjoy learning new technologies and improving my technical skills every day.
