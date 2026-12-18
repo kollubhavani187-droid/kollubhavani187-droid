@@ -23,3 +23,8 @@
 
 ## About Me
 I am a passionate learner. I enjoy learning new technologies and improving my technical skills every day.
+
+## Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/durga-bhavani-2141ba344/)
+- GitHub: [My GitHub Profile](https://github.com/kollubhavani187-droid)
